@@ -12,7 +12,7 @@ let seconds = 0, timerId = null;
 async function loadSets() {
   const imported = store.get("gq-imported-sets", []);
   try {
-    const res = await fetch("data/questions.json");
+    const res = await fetch("data/questions.json?v=" + Date.now(), { cache: "no-store" });
     const data = await res.json();
     sets = [...data.sets, ...imported];
   } catch { sets = imported; }
