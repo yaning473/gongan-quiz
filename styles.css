@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f4f6fa;color:#1c2430}
+header{background:#1f3864;color:#fff;padding:20px 16px 0}
+header h1{margin:0;font-size:22px}
+.sub{opacity:.85;margin:6px 0 14px;font-size:13px}
+nav{display:flex;gap:8px}
+.tab{background:transparent;border:0;color:#cdd8ee;padding:10px 14px;font-size:15px;cursor:pointer;border-bottom:3px solid transparent}
+.tab.active{color:#fff;border-bottom-color:#f2b705;font-weight:600}
+main{max-width:860px;margin:0 auto;padding:16px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+select,button,.import{background:#fff;border:1px solid #c4cede;border-radius:8px;padding:8px 12px;font-size:14px;cursor:pointer}
+#timer{font-variant-numeric:tabular-nums;font-weight:600}
+.scope{color:#445;font-size:14px}
+.card{background:#fff;border:1px solid #dde3ee;border-radius:12px;padding:16px;margin:12px 0}
+.meta{font-size:12px;color:#68738a;margin-bottom:6px}
+.prompt{font-size:16px;line-height:1.6;white-space:pre-wrap}
+textarea{width:100%;min-height:84px;margin-top:10px;padding:10px;border:1px solid #c4cede;border-radius:8px;font-size:15px;line-height:1.6;resize:vertical}
+.answer{display:none;margin-top:12px;background:#f0f5e9;border-left:4px solid #5b8c3e;padding:10px 12px;line-height:1.7;white-space:pre-wrap}
+.kw{font-size:13px;color:#445;margin-top:8px}
+.kw b{color:#1f3864}
+.grade{display:none;gap:8px;margin-top:10px}
+.grade button.sel{background:#1f3864;color:#fff}
+.primary{display:block;width:100%;background:#1f3864;color:#fff;border:0;padding:14px;font-size:16px;border-radius:10px;margin:16px 0;cursor:pointer}
+.result{font-weight:600;text-align:center}
+footer{max-width:860px;margin:0 auto;padding:0 16px 28px;color:#68738a;font-size:13px;line-height:1.6}
+.empty{color:#68738a;text-align:center;padding:32px 0}

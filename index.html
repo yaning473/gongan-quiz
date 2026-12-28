@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公安学考研做题软件</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>公安学考研做题软件</h1>
+  <p class="sub">621 法学基础（二） · 821 公安学基础理论和管理学</p>
+  <nav>
+    <button data-view="quiz" class="tab active">今日习题</button>
+    <button data-view="wrong" class="tab">错题本 <span id="wrongCount"></span></button>
+    <button data-view="history" class="tab">记录</button>
+  </nav>
+</header>
+<main>
+  <section id="view-quiz">
+    <div class="bar">
+      <select id="setSelect" aria-label="选择习题套"></select>
+      <span id="timer">00:00</span>
+      <button id="timerBtn">开始计时</button>
+      <label class="import">导入题库 JSON<input type="file" id="importFile" accept=".json" hidden></label>
+    </div>
+    <p id="scope" class="scope"></p>
+    <div id="questions"></div>
+    <button id="submitBtn" class="primary">提交并查看参考答案</button>
+    <p id="result" class="result"></p>
+  </section>
+  <section id="view-wrong" hidden>
+    <div class="bar"><button id="exportWrong">导出错题本</button><button id="clearWrong">清空错题本</button></div>
+    <div id="wrongList"></div>
+  </section>
+  <section id="view-history" hidden><div id="historyList"></div></section>
+</main>
+<footer>先闭卷作答，再对照参考答案自评：掌握 / 模糊 / 不会。“模糊”和“不会”自动进入错题本。</footer>
+<script src="app.js"></script>
+</body>
+</html>
